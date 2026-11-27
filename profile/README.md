@@ -1,129 +1,131 @@
 # Team Silvortex
 
-**Tools for scientific computing, software development, and human–AI collaboration.**
+**Open systems for scientific computing, creative software, and human–AI collaboration.**
 
-Team Silvortex builds programmable systems that turn ideas into executable,
-inspectable, and reproducible work. Our projects span finite-element research,
-network debugging, application design, collaborative execution, and heterogeneous
-computing.
+We build programmable infrastructure that turns ideas into **executable, inspectable, and reproducible work**. Our projects span finite-element research, network debugging, application and game authoring, agent-facing semantic interfaces, collaborative systems, and heterogeneous compilation.
 
-We are developing a connected ecosystem, not a single monolithic application.
-Each project has its own responsibilities, implementation, and release lifecycle;
-integration grows through explicit contracts and real workloads.
+Team Silvortex is a **portfolio of connected projects**, not a finished all-in-one product. Each repository has its own contracts, license, tests, and release lifecycle. We favor working prototypes, reproducible evidence, and explicit limitations over feature claims that outrun implementation.
 
-## Projects
+## Current development snapshot
 
-### [Kyuubiki](https://github.com/Team-silvortex/kyuubiki)
+*Repository source and documentation reviewed on November 27, 2026. Source checkpoints, local installations, pre-releases, and publicly distributed releases are different kinds of evidence.*
 
-**A FEM workstation, workflow system, and distributed simulation runtime.**
+| Project | Current recorded line | What that means |
+| --- | --- | --- |
+| [Kyuubiki](https://github.com/Team-silvortex/kyuubiki) | **daji 3.x**; latest version-named source checkpoint **3.8.4** | A working FEM/workflow/distributed-runtime codebase under reliability and research-validation hardening. The last installation documented in its main README is **3.7.8**; a newer commit is not an independently verified public release. |
+| [Gewyvern](https://github.com/Team-silvortex/gewyvern) + [Leserpent](https://github.com/Team-silvortex/gewyvern/blob/main/LESERPENT.md) | **2.7.x** source line (**2.7.1** checkpoint) | Network debugger and cross-platform control stack. GitHub's latest *non-prerelease* entry remains [v2.0.0](https://github.com/Team-silvortex/gewyvern/releases/tag/v2.0.0); ongoing source and field-validation work has its own scope. |
+| [NuisLang](https://github.com/Team-silvortex/nuislang) | **beta-0.19.3** source checkpoint | AOT-first heterogeneous toolchain with bounded native and provider-backed proofs. Compiler self-hosting and a production-ready native application engine are **not yet complete**. |
+| [LeseLang](https://github.com/Team-silvortex/leselang) | **0.2.3** source | Independently maintained typed agent-control language, bytecode VM, and host-operation protocols, with Rust, JavaScript/TypeScript, and C# integration examples. |
+| [Viento Studio](https://github.com/Team-silvortex/viento-studio) | **0.3.1** source | Experimental creative IDE with structured authoring, scene construction, Godot project assembly, and bounded runtime checks. The separately documented installed Linux baseline is **0.2.0**. |
+| [Cyanrex](https://github.com/Team-silvortex/cyanrex-lab) | **0.6.8** source | Self-hosted eBPF teaching plus local task authoring and a distinct, bounded platform-host path; general collaboration and autonomous execution are still staged work. |
+| [Suzaku Map](https://github.com/Team-silvortex/Suzaku-map) | **0.10.6 Linux Alpha** | A local-first continuous-writing input method with optional model suggestions; currently focused on a documented Ubuntu/IBus desktop profile. |
 
-Kyuubiki combines modeling, operator workflows, execution, and result review.
-Its Rust, Python, and Elixir Headless SDKs let research systems and AI agents
-use backend capabilities without requiring GUI automation. Human inspection,
-authorization, numerical validation, and reproducible evidence remain part of
-the research process.
+For up-to-date behavior, consult each project's README, status documents, release notes, and validation records. A version-named commit by itself does **not** prove packaging, installation, hardware qualification, or public distribution.
 
-The direction is a Blender-like environment for finite-element research:
-visual when that helps, headless when automation matters, and extensible through
-portable contracts. Current work prioritizes complete, recoverable research
-journeys and workload-specific reliability.
+## Our projects
 
-### [Gewyvern](https://github.com/Team-silvortex/gewyvern) and [Leserpent](https://github.com/Team-silvortex/gewyvern/blob/main/LESERPENT.md)
+### [Kyuubiki](https://github.com/Team-silvortex/kyuubiki) — programmable scientific work
 
-**Protocol-aware network debugging and multi-instance control.**
+**A FEM workstation, customizable research workflow system, and distributed execution environment.**
 
-Gewyvern is a Linux-first, eBPF-based debugger for bounded observation sessions,
-protocol-flow reconstruction, deterministic reasoning, and replayable reports.
-Leserpent provides cross-platform control of multiple independent authorities
-and their Gewyvern runtimes.
+Kyuubiki combines visual modeling and result inspection with an engine, operators, TaskIR-based workflows, an Orchestra control plane, and execution Agents. Researchers can organize their **own** processes rather than being limited to a fixed catalog of official workflows. Rust, Python, and Elixir headless SDK paths support tool and AI-agent integration without requiring GUI automation.
 
-The repository also contains Gewylang protocol tooling and Leselang semantic
-automation. GUI, Web, CLI, and code-driven control share protocol operations
-rather than maintaining separate meanings for the same action. Etragon remains
-an optional, incubating advisory-learning component.
+The goal is a **Blender-like environment for FEM research**: interactive where inspection helps, headless where repeatability matters, and extensible through explicit contracts. Current work focuses on bounded research journeys, recovery and provenance, numerical checks, and preparation for real-world validation. A successful model API connection is not evidence of independent scientific correctness.
 
-### [Viento Studio](https://github.com/Team-silvortex/viento-studio)
+[Project and documentation](https://github.com/Team-silvortex/kyuubiki) · [Current evidence ledger](https://github.com/Team-silvortex/kyuubiki/blob/main/docs/current-line.md)
 
-**The future official IDE for user-space applications in the Nuis ecosystem.**
+### [Gewyvern](https://github.com/Team-silvortex/gewyvern) + [Leserpent](https://github.com/Team-silvortex/gewyvern/blob/main/LESERPENT.md) — network diagnosis and control
 
-Viento is evolving into a design-first application development environment:
-define worlds, objects, environments, and resources; inspect a build plan;
-then build, run, and inspect the resulting program. Human interaction and AI
-automation are intended to operate through the same semantic commands.
+**Linux/eBPF-oriented protocol debugging, deterministic reports, and multi-instance management.**
 
-Today, its working foundation is document and original-character/worldbuilding
-authoring, object-property editing, and recoverable batch changes. These are
-practical starting points, not the limit of its intended role. The full
-application IDE and Nuis integration are being developed incrementally, while
-preserving existing projects and the distinction between design, build, and
-runtime state.
+Gewyvern turns bounded network observation into structured flow reconstruction, reason chains, and replayable JSON/HTML reports and runtime APIs. Its registered protocol packages and GewyLang tooling give debugging sessions a programmable surface. Leserpent adds a cross-platform management layer for independent runtime authorities and their instances.
 
-### [Cyanrex](https://github.com/Team-silvortex/cyanrex-lab)
+The 2.7.x work continues to improve failure visibility, persistence, interruption handling, and field validation. The live collector, protocol model, remote control path, and host/device acceptance each have distinct boundaries; simulated facts and replay fixtures do not certify arbitrary production traffic.
 
-**A collaborative work environment in development for people, AI agents, and compute.**
+[Gewyvern](https://github.com/Team-silvortex/gewyvern) · [Leserpent](https://github.com/Team-silvortex/gewyvern/blob/main/LESERPENT.md) · [Field validation](https://github.com/Team-silvortex/gewyvern/blob/main/docs/field-validation.md)
 
-Cyanrex currently provides a browser-based eBPF experimentation and teaching
-system. Its next-generation architecture expands that foundation into
-workspaces, artifacts, tasks, runs, reviews, and explicit authorization.
+### [NuisLang](https://github.com/Team-silvortex/nuislang) — heterogeneous software production
 
-The aim is to coordinate collaborative work without confusing an AI planner
-with an execution node, or a proposed task with permission to execute it.
-Teaching remains a concrete domain for this work. New collaboration capabilities
-are introduced through staged migration, not assumed to be live merely because
-their architecture has been documented.
+**An AOT-first systems language and toolchain organized around NIR, YIR, registered Nustar backends, Nsld, and explicit execution contracts.**
 
-### [NuisLang](https://github.com/Team-silvortex/nuislang)
+Nuis explores a common semantic foundation for CPU, shader, kernel, data, network, and other defined compute domains. Its current application-led development uses **ns-nova image and interactive-session workloads** to expose compiler/runtime gaps, verify bounded hardware-backed paths, and guide staged compiler self-hosting.
 
-**An AOT-first heterogeneous systems language and software-production toolchain.**
+The longer-range research agenda has five connected architectural themes:
 
-Nuis organizes CPU, shader, kernel, data, network, and C-compatibility domains
-around NIR, YIR, registered Nustar backends, and shared execution contracts.
-Its scope extends from language semantics and compilation to linking, resource
-management, artifacts, and runtime coordination.
+1. **Contract-based extensibility:** YIR semantics and registered backends rather than a monolithic collection of device-specific rules.
+2. **Formal verification:** Vulpoya and a future FVaarch64/FCPU path for properties with explicit specifications and trust assumptions.
+3. **Bounded time and failure behavior:** temporal budgets, causality, cancellation, circuit breaking, and controlled degradation.
+4. **Space–time compute unification:** a Data Fabric direction spanning heterogeneous calls, data movement, and cross-node state transitions.
+5. **Hot-path synchronous folding:** reducing asynchronous state-machine overhead where equivalence and admission constraints permit it.
 
-Current development is application-led, using ns-nova workloads to expose
-foundation gaps while advancing staged compiler self-hosting. The wider effort
-includes ns-nova's interactive application and engine work, yalivia's dynamic
-execution direction, and Vulpoya's analysis and verification work. These have
-their own milestones; they are not all finished or independently released
-products.
+**These are architectural commitments and research directions, not five universally shipped features.** Nuis remains AOT-first; future JIT and dynamic execution work in yalivia is a separate layer. Native CPU callback coverage, provider-backed rendering, and self-hosting each have explicit acceptance limits.
 
-## How the ecosystem fits together
+[Toolchain](https://github.com/Team-silvortex/nuislang) · [Current mainline](https://github.com/Team-silvortex/nuislang/blob/main/docs/current-mainline-map.md) · [Capability snapshot](https://github.com/Team-silvortex/nuislang#capability-snapshot)
 
-The intended division of responsibility is straightforward: **Viento designs
-applications; Nuis provides their production toolchain; Cyanrex coordinates
-collaborative work; Kyuubiki supplies a scientific research environment; and
-Gewyvern with Leserpent supports network diagnosis and control.** This describes
-the direction of integration, not an already-complete end-to-end stack.
+### [LeseLang](https://github.com/Team-silvortex/leselang) — semantic interfaces for agents
 
-Shared identity and hosted distribution are developed separately from the
-public runtimes. Each project's local-use, self-hosting, licensing, and
-compatibility contracts remain explicit. Existing applications do not need to
-wait for a future operating system or a wholesale rewrite to be useful.
+**An embeddable agent-control language, compiler, and interpreted bytecode VM.**
 
-[Sirius](https://github.com/Team-silvortex/sirius) is reserved for longer-term
-kernel work. The broader direction includes Nuis OS and spatial computing;
-these are future system goals, not currently available products.
+Instead of guessing GUI coordinates, a host can expose typed operations and task semantics. An agent can inspect the contract, generate a LeseLang program, request authorized effects, and check observed results. The runtime keeps an explicit **poll → authorize → dispatch → accept** boundary, with application authority remaining in the host.
 
-## How we build
+The independent repository includes Rust embedding, JavaScript/TypeScript integration, .NET host examples, and bounded reference GUI hosts. Integration into Nuis-native applications is a direction, not a blanket claim that every GUI framework already implements the protocol.
 
-- **Scientific practice.** Form hypotheses, build working systems, test them,
-  and revise claims when the evidence changes.
-- **Explicit contracts.** Keep interfaces, ownership, authorization, and
-  lifecycle boundaries clear across languages, processes, and devices.
-- **Human control.** Make automation inspectable and constrained; an AI-generated
-  plan is not its own authorization or proof of correctness.
-- **Evidence-backed delivery.** Distinguish source implementation, tested scope,
-  installed artifacts, and public releases. Open development does not remove
-  the need for compatibility, recovery, and security work.
+[Start with LeseLang](https://github.com/Team-silvortex/leselang) · [Current status](https://github.com/Team-silvortex/leselang/blob/main/STATUS.md)
+
+### [Viento Studio](https://github.com/Team-silvortex/viento-studio) — structured creative authoring
+
+**An experimental IDE for original worlds, characters, narratives, and interactive applications.**
+
+Viento currently supports structured project assets, object projections, scene authoring, behavior bindings, media resources, reviewable changes, and exportable backend projects. A Godot 4 path tests 2D composition and execution; a separate limited Bevy headless path checks interface boundaries.
+
+The longer-term direction is a NuisLang/ns-nova/yalivia-native creative environment. Today it is **not** a fully integrated Nuis IDE, finished general-purpose game engine, or standalone game distribution pipeline.
+
+[Studio](https://github.com/Team-silvortex/viento-studio) · [Current capabilities](https://github.com/Team-silvortex/viento-studio/blob/main/docs/STATUS.md)
+
+### [Cyanrex](https://github.com/Team-silvortex/cyanrex-lab) — collaboration and technical education
+
+**A self-hosted teaching environment evolving toward a general task-and-artifact collaboration system.**
+
+The existing browser application supports eBPF learning workflows and teacher-managed execution on trusted Linux environments. Local Task drafts, a separate low-privilege platform host, and scoped content-transfer components form a staged foundation for broader workspaces, artifacts, runs, and reviews.
+
+These paths have different persistence and authorization boundaries. The current release should not be mistaken for a deployed multi-user agent orchestration service.
+
+[Cyanrex](https://github.com/Team-silvortex/cyanrex-lab) · [Project status](https://github.com/Team-silvortex/cyanrex-lab/blob/main/docs/en/project-status.md)
+
+### [Suzaku Map](https://github.com/Team-silvortex/Suzaku-map) — local-first writing
+
+**An IBus input method for drafting, revising, and committing continuous text.**
+
+Suzaku provides word and sentence candidates, Chinese Pinyin, English completion, basic Japanese input fallback, and optional local/cloud model assistance. The published 0.10.6 Alpha targets a specific Linux desktop baseline; broader platform support remains experimental.
+
+[Repository and downloads](https://github.com/Team-silvortex/Suzaku-map) · [Getting started](https://github.com/Team-silvortex/Suzaku-map/blob/main/docs/users/getting-started.md)
+
+## How the ecosystem fits
+
+The division of responsibility is intentional:
+
+- **Kyuubiki** provides scientific research and distributed execution workflows.
+- **Gewyvern and Leserpent** support network diagnosis, protocol analysis, and multi-instance control.
+- **Viento Studio** structures creative application authoring.
+- **NuisLang** develops the compiler, backend, and runtime contracts for heterogeneous applications.
+- **LeseLang** provides a typed semantic control surface for humans, tools, and AI agents.
+- **Cyanrex** develops shared task/artifact coordination, starting from technical education.
+- **Suzaku Map** explores local-first, model-optional text input.
+
+Cross-project integration is incremental. Shared accounts, hosted distribution, and commercial services have separate trust and ownership boundaries; they do not redefine the local capabilities of the open-source projects.
+
+[Sirius](https://github.com/Team-silvortex/sirius), Nuis OS, and spatial/XR systems are **long-term platform goals**, not products that users should assume are available today.
+
+## Engineering principles
+
+- **Science before slogans.** Propose hypotheses, run experiments, measure real workloads, and correct claims when evidence disagrees.
+- **Contracts before magic.** Model data, ownership, authorization, resource lifetime, and observable effects explicitly.
+- **Inspectable AI collaboration.** A model proposal is neither execution permission nor a proof of correctness.
+- **Clear maturity boundaries.** Separate implemented source, bounded tests, installed artifacts, public releases, and future designs.
+- **Open participation.** We value reproducible issues, targeted tests, real application workloads, technical review, and documentation.
 
 ## Explore and contribute
 
-Start with the repository closest to your task. Its README, architecture notes,
-release records, and validation evidence describe what is available and what
-remains in development. Each repository's license and contribution guidelines
-apply independently.
+Choose the repository closest to your task. Its contribution rules, license, security reporting channel, documentation, and current tests are authoritative for that project.
 
-Reproducible bug reports, real workloads, tests, documentation, and focused
-contributions help turn the broader direction into useful tools. For security
-issues, follow the affected project's published reporting process.
+We welcome constructive engineering feedback, reproducible reports, and focused contributions that make these systems more reliable and useful.
